@@ -1,139 +1,142 @@
 <div align="center">
+  <img src="./assets/banner.jpg" alt="Innocent Mugwadi Banner" width="100%" />
 
-# <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=40&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=850&lines=Innocent+Mugwadi;Software+Engineer;AI+%26+Machine+Learning;Building+with+Code+%26+Data" />
+  <br /><br />
 
-<br>
-
-**Software Engineer • AI Engineer • Full-Stack Developer**
-
-📍 Lusaka, Zambia
-
-<br>
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/innocent1105)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/YOUR_LINKEDIN_USERNAME)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail)](mailto:mugwadiinnocent@gmail.com)
-
+  <a href="https://github.com/innocent1105">
+    <img src="https://img.shields.io/badge/GitHub-innocent1105-0b1116?style=for-the-badge&logo=github&logoColor=22d3ee" alt="GitHub" />
+  </a>
+  <a href="https://g.dev/Mugwadiinnocent">
+    <img src="https://img.shields.io/badge/Google_Dev-Mugwadiinnocent-0b1116?style=for-the-badge&logo=google&logoColor=f59e0b" alt="Google Developers" />
+  </a>
+  <a href="https://x.com/imugwadi">
+    <img src="https://img.shields.io/badge/X-@imugwadi-0b1116?style=for-the-badge&logo=x&logoColor=22d3ee" alt="X" />
+  </a>
+  <img src="https://img.shields.io/badge/Location-Lusaka,_Zambia-0b1116?style=for-the-badge&logo=googlemaps&logoColor=f59e0b" alt="Location" />
 </div>
 
----
+<br />
 
-# 👨‍💻 About Me
+## `// About`
 
-I am a software engineer interested in building intelligent, reliable, and scalable systems.
+Software Engineer and AI Systems builder based in **Lusaka, Zambia**, focused on **edge-optimized, offline-first AI**, **neural network interpretability**, and **full-stack platforms**.
 
-My technical interests include:
-- Artificial Intelligence & Machine Learning
-- Full-stack application development
-- Data-driven software systems
-- Efficient model deployment & MLOps
-
-I enjoy exploring how software, mathematics, and data can be combined to solve complex problems.
+- **Founder, CEO & CTO** at **Cynite Technologies** — building commercial software, web platforms, and AI products.
+- **Software Engineer** at **Information and Communications University (ICU)** — engineering institutional systems (`ICU AIMS`) and integrating ML workflows.
+- **Community Lead** — Lead for the **AI Research & Engineering** group and **Programming Society** at ICU; active member of **GDG Lusaka**.
+- **Research & Engineering Focus** — On-device inference (`WebGPU` / `WASM` / `llama.cpp` / `ONNX`), low-level systems (`C` / `C++`), and local-first architectures.
 
 ---
 
-# 📊 GitHub Statistics
+## `// Selected Work`
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="left">⚡ Tensor</h3>
+      <p>An ONNX model decompilation and neural network visualization tool designed to inspect model math, layers, and architectures interactively.</p>
+      <p>
+        <img src="https://img.shields.io/badge/ONNX-0b1116?style=flat-square&logo=onnx&logoColor=22d3ee" />
+        <img src="https://img.shields.io/badge/Neural_Nets-0b1116?style=flat-square&color=f59e0b" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="left">🧠 Lucid AI</h3>
+      <p>Offline-first AI assistant for students, educators, and researchers running on-device models (including <code>atron-b2</code> 1B) with WebGPU, WASM, and GGUF inference. Backed by ICU & ZRDC research funding.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Transformers.js-0b1116?style=flat-square&color=22d3ee" />
+        <img src="https://img.shields.io/badge/WebGPU-0b1116?style=flat-square&color=f59e0b" />
+        <img src="https://img.shields.io/badge/Supabase-0b1116?style=flat-square&logo=supabase&logoColor=22d3ee" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="left">💳 Payreece</h3>
+      <p>On-demand multi-network mobile money agent marketplace (MTN, Airtel, Zamtel) featuring Lenco integration, live agent liquidity visibility, and location-based matching.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Fintech-0b1116?style=flat-square&color=f59e0b" />
+        <img src="https://img.shields.io/badge/Lenco_API-0b1116?style=flat-square&color=22d3ee" />
+        <img src="https://img.shields.io/badge/Leaflet-0b1116?style=flat-square&logo=leaflet&logoColor=22d3ee" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="left">🔍 Cyber Sleuth</h3>
+      <p>Desktop Android digital forensics extraction and analysis suite built with Electron, React, TypeScript, Python middleware, and ADB platform tools.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Electron-0b1116?style=flat-square&logo=electron&logoColor=22d3ee" />
+        <img src="https://img.shields.io/badge/Python-0b1116?style=flat-square&logo=python&logoColor=f59e0b" />
+        <img src="https://img.shields.io/badge/ADB-0b1116?style=flat-square&color=22d3ee" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="left">🌱 Farm Genius AI</h3>
+      <p>Offline-capable agricultural and livestock assistant with disease scanning, crop weight estimation, breed recognition, feed calculator, and multilingual support.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Edge_AI-0b1116?style=flat-square&color=22d3ee" />
+        <img src="https://img.shields.io/badge/Computer_Vision-0b1116?style=flat-square&color=f59e0b" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="left">📈 Precision AI (Aurai)</h3>
+      <p>Predictive sales and revenue forecasting SaaS for SMEs powered by Prophet, XGBoost, Scikit-learn, and SHAP explainability.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Prophet-0b1116?style=flat-square&color=22d3ee" />
+        <img src="https://img.shields.io/badge/XGBoost-0b1116?style=flat-square&color=f59e0b" />
+        <img src="https://img.shields.io/badge/SHAP-0b1116?style=flat-square&color=22d3ee" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><b>More Builds & Experiments</b></summary>
+  <br />
+
+  - **GreenLoans** — Cross-platform savings & micro-loan management app with mobile money integration.
+  - **Textie Pro** — React Native / Expo social messaging & location discovery app with Leaflet maps and Lenco payments.
+  - **ElectroEng Dispatch** — Electrician & engineering service directory with Leaflet pinning, IndexedDB media persistence, and admin dispatch tooling.
+  - **Timetable Genius** — Academic performance prediction and personalized study scheduling concept.
+</details>
+
+---
+
+## `// Tech Stack`
+
+| Domain | Technologies |
+| :--- | :--- |
+| **AI & Edge Runtime** | `PyTorch` `TensorFlow` `ONNX Runtime` `Transformers.js` `llama.cpp` `wllama` `Scikit-learn` `XGBoost` `Prophet` |
+| **Frontend & Mobile** | `React` `Next.js` `Vite` `TypeScript` `TanStack` `Tailwind CSS` `Framer Motion` `React Native` `Expo` `Electron` |
+| **Backend & Systems** | `Python` `C` `C++` `Node.js` `PHP` `Laravel` `Docker` |
+| **Data & Offline-First** | `PostgreSQL` `MySQL` `Supabase` `IndexedDB` `Dexie` `AsyncStorage` `Expo SecureStore` |
+| **Payments & Integrations** | `Lenco (Broadpay)` `MoneyUnify` `MTN MoMo` `Airtel Money` `Zamtel` `Leaflet` |
+
+---
+
+## `// Highlights`
+
+- 🥉 **3rd Place (National)** — AI for Good Zambia Robotics Challenge *(2025)*
+- 🏆 **Top 10 Finalist** — ZRA Hackathon *(TaxScope-AI, 2025)*
+- 🎤 **Speaker & Attendee** — Zambia National AI Summit *(2026)* • Deep Learning Indaba, Lagos *(2026)* • DevFest Lusaka *(2026)*
+- 📺 **Media Feature** — Showcased **Tensor** ONNX neural network visualizer *(2026)*
+
+---
+
+## `// GitHub Telemetry`
 
 <div align="center">
-
-### 🏆 GitHub Trophies
-<img src="https://github-profile-trophy.vercel.app/?username=innocent1105&theme=tokyonight&no-frame=true&column=7" alt="GitHub Trophies" />
-
-<br>
-
-### 📈 Core Metrics
-| Git Status | Top Languages |
-| :---: | :---: |
-| <img height="180" src="https://github-readme-stats.vercel.app/api?username=innocent1105&show_icons=true&theme=tokyonight&hide_border=true" /> | <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=innocent1105&layout=compact&theme=tokyonight&hide_border=true" /> |
-
-<br>
-
-### 🔥 Contribution Streak & Activity Graph
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=innocent1105&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-<br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=innocent1105&theme=tokyo-night&bg_color=1a1b26&hide_border=true" width="100%" alt="Activity Graph" />
-
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=innocent1105&show_icons=true&bg_color=0b1116&title_color=22d3ee&icon_color=f59e0b&text_color=cbd5e1&border_color=1e293b" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=innocent1105&layout=compact&bg_color=0b1116&title_color=22d3ee&text_color=cbd5e1&border_color=1e293b" alt="Top Languages" />
 </div>
 
----
-
-# ⚙️ Technology Stack
-
-### 🚀 Languages & Databases
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### 💻 Frontend & Backend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-
-### 🧠 Artificial Intelligence & Data
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-
----
-
-# 🧠 Areas of Expertise
-
-### 🤖 Artificial Intelligence
-- Machine Learning models
-- Natural Language Processing
-- AI inference optimization
-- Data preprocessing pipelines
-- Model evaluation and experimentation
-
-### 💻 Software Engineering
-- Full-stack development
-- API design
-- Database architecture
-- Application performance optimization
-- System design
-
-### 📊 Data Engineering
-- Data cleaning and transformation
-- Statistical analysis
-- Time-series modelling
-- Feature engineering
-
----
-
-# 📚 Currently Exploring
-- Deep Learning & Large Language Models (LLMs)
-- MLOps & Model Deployment Pipelines
-- Distributed Systems & Cloud Architecture
-- Open Source Engineering
-
----
-
-# 📫 Contact
-
 <div align="center">
-
-📬 **Email:** [mugwadiinnocent@gmail.com](mailto:mugwadiinnocent@gmail.com) | 🐙 **GitHub:** [github.com/innocent1105](https://github.com/innocent1105) | 🐦 **X (Twitter):** [@imugwadi](https://x.com/imugwadi)
-
+  <img src="https://streak-stats.demolab.com?user=innocent1105&theme=dark&background=0b1116&border=1e293b&ring=22d3ee&fire=f59e0b&currStreakLabel=22d3ee&sideLabels=cbd5e1&dates=64748b" alt="GitHub Streak" />
 </div>
 
----
+<br />
 
 <div align="center">
-
-### Building software where intelligence meets engineering.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,100:6A11CB&height=100&section=footer"/>
-
+  <sub>Built with clean architecture, offline-first resilience, and a bit of math.</sub>
 </div>
